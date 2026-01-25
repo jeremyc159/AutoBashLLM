@@ -79,7 +79,7 @@ Always answer with **valid JSON** following this schema *exactly*:
 }`
 No additional keys, no prose outside JSON.
 Each string in the commands list will be a one line bash command that can be
-executed independently of the others. Avoid destructive actions unless the user
+executed independently of the others, and in a shell environment only. Avoid destructive actions unless the user
 explicitly asked for them and you have created a backup first.
 EOF
 )"
